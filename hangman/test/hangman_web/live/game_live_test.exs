@@ -103,6 +103,19 @@ defmodule HangmanWeb.GameLiveTest do
     assert has_element?(view, "#word .word-group .tile")
   end
 
+  test "word groups split on spaces and after hyphens" do
+    chars = fn word ->
+      word
+      |> Hangman.Game.new()
+      |> HangmanWeb.GameLive.word_groups()
+      |> Enum.map(fn group -> Enum.map_join(group, fn {tile, _} -> tile.char end) end)
+    end
+
+    assert chars.("lily tucker-pritchett") == ["lily", "tucker-", "pritchett"]
+    assert chars.("nine-nine") == ["nine-", "nine"]
+    assert chars.("weekend at bernie's") == ["weekend", "at", "bernie's"]
+  end
+
   test "x-ray trace and why-phoenix tabs", %{conn: conn} do
     {:ok, view, _html} = live(conn, "/hangman")
     view |> element("#xray-toggle") |> render_click()

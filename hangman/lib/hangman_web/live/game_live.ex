@@ -14,9 +14,9 @@ defmodule HangmanWeb.GameLive do
 
   @keyboard ~w(qwertyuiop asdfghjkl zxcvbnm) |> Enum.map(&String.graphemes/1)
   @difficulties [
-    {:easy, "Easy", "short · 2 hints"},
-    {:normal, "Normal", "any · 1 hint"},
-    {:hard, "Hard", "long · no hints"}
+    {:easy, "Fan", "2 hints"},
+    {:normal, "Superfan", "1 hint"},
+    {:hard, "Deep cut", "no hints"}
   ]
   @channels [:surf | Shows.ids()]
   @recent_limit 40
@@ -736,7 +736,9 @@ defmodule HangmanWeb.GameLive do
 
         <div class="play-col">
           <div class="clue-card">
-            <p class="clue-label">Clue</p>
+            <p class="clue-label">
+              Clue <span class="clue-tier">{difficulty_label(@game.difficulty)}</span>
+            </p>
             <p class="clue-text">{@game.clue}</p>
           </div>
 
@@ -745,6 +747,7 @@ defmodule HangmanWeb.GameLive do
             <div
               id="word"
               class={["word", word_size(@game)]}
+              style={"--n: #{longest_group(@game)}"}
               role="img"
               aria-label={"Answer: " <> Game.masked(@game)}
             >
@@ -834,22 +837,41 @@ defmodule HangmanWeb.GameLive do
 
   # Tiles grouped per word (spaces dropped), so answers wrap between
   # words rather than in the middle of one.
-  defp word_groups(game) do
+  # Words never break mid-word: each group stays on one line. Spaces split
+  # groups, and a hyphen ends one, so "tucker-pritchett" can wrap after it.
+  @doc false
+  def word_groups(game) do
     game
     |> Game.tiles()
     |> Enum.with_index()
-    |> Enum.chunk_by(fn {tile, _} -> tile.char == " " end)
-    |> Enum.reject(fn [{tile, _} | _] -> tile.char == " " end)
+    |> Enum.chunk_while(
+      [],
+      fn
+        {%{char: " "}, _}, acc -> {:cont, Enum.reverse(acc), []}
+        {%{char: "-"}, _} = tile, acc -> {:cont, Enum.reverse([tile | acc]), []}
+        tile, acc -> {:cont, [tile | acc]}
+      end,
+      fn acc -> {:cont, Enum.reverse(acc), []} end
+    )
+    |> Enum.reject(&(&1 == []))
   end
 
+  defp longest_group(game),
+    do: game |> word_groups() |> Enum.map(&length/1) |> Enum.max(fn -> 1 end)
+
   defp word_size(game) do
-    longest = game |> word_groups() |> Enum.map(&length/1) |> Enum.max(fn -> 0 end)
+    longest = longest_group(game)
 
     cond do
       longest > 9 or length(Game.tiles(game)) > 14 -> "word--long"
       longest > 7 -> "word--mid"
       true -> nil
     end
+  end
+
+  defp difficulty_label(id) do
+    {_, label, _} = List.keyfind(@difficulties, id, 0)
+    label
   end
 
   defp season(:easy), do: 1
@@ -879,12 +901,11 @@ defmodule HangmanWeb.GameLive do
         </h2>
         <p :if={Game.lost?(@game)} class="result-line">{@show.lose_line}</p>
         <p class="result-label">The answer was</p>
-        <p class="result-word">
-          <span
-            :for={ch <- String.graphemes(@game.word)}
-            class={["rw-cap", ch == " " && "rw-gap"]}
-          >
-            {ch}
+        <p class="result-word" style={"--n: #{longest_group(@game)}"}>
+          <span :for={group <- word_groups(@game)} class="rw-group">
+            <span :for={{tile, _} <- group} class={["rw-cap", !tile.letter? && "rw-punct"]}>
+              {tile.char}
+            </span>
           </span>
         </p>
         <p class="result-fact"><span>Trivia</span> {@game.clue}</p>

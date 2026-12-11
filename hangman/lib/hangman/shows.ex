@@ -3,8 +3,9 @@ defmodule Hangman.Shows do
   The four sitcom "channels": who they are, how they talk, and their
   trivia word banks (compiled in from `priv/words/<show>.txt`).
 
-  Each word file line is `answer | clue`. Reading them at compile time
-  means the words ship inside the release, with no runtime file paths.
+  Each word file line is `answer | tier | clue`, where tier 1 is for fans,
+  2 for superfans and 3 for deep cuts. Reading them at compile time means
+  the words ship inside the release, with no runtime file paths.
   """
 
   @shows [
@@ -104,8 +105,10 @@ defmodule Hangman.Shows do
              |> String.split("\n", trim: true)
              |> Enum.reject(&String.starts_with?(&1, "#"))
              |> Enum.map(fn line ->
-               [word, clue] = line |> String.split("|", parts: 2) |> Enum.map(&String.trim/1)
-               %{word: String.downcase(word), clue: clue}
+               [word, tier, clue] =
+                 line |> String.split("|", parts: 3) |> Enum.map(&String.trim/1)
+
+               %{word: String.downcase(word), tier: String.to_integer(tier), clue: clue}
              end)
              |> Enum.filter(&Regex.match?(~r/^[a-z][a-z \-']{2,}[a-z]$/, &1.word))
              |> Enum.uniq_by(& &1.word)
@@ -142,9 +145,10 @@ defmodule Hangman.Shows do
   def total_words, do: @bank |> Map.values() |> Enum.map(&length/1) |> Enum.sum()
 
   @doc """
-  Pick a random entry for `id` (or `:surf` for any show), sized for
-  `difficulty`: easy 4-7 letters, normal 5-11, hard 9+. Words in `exclude`
-  are skipped when possible. Returns `{show_id, %{word, clue}}`.
+  Pick a random entry for `id` (or `:surf` for any show) from the tier
+  that matches `difficulty`: easy draws fan questions, normal superfan
+  ones, hard deep cuts. Words in `exclude` are skipped when possible.
+  Returns `{show_id, %{word, tier, clue}}`.
   """
   def random(id, difficulty \\ :normal, exclude \\ [])
 
@@ -152,8 +156,8 @@ defmodule Hangman.Shows do
 
   def random(id, difficulty, exclude) when id in @ids do
     entries = entries(id)
-    sized = Enum.filter(entries, &fits?(&1.word, difficulty))
-    pool = if sized == [], do: entries, else: sized
+    tiered = Enum.filter(entries, &(&1.tier == tier(difficulty)))
+    pool = if tiered == [], do: entries, else: tiered
 
     entry =
       case Enum.reject(pool, &(&1.word in exclude)) do
@@ -170,15 +174,8 @@ defmodule Hangman.Shows do
     Enum.at(titles, rem(n - 1, length(titles)))
   end
 
-  def letter_count(word), do: word |> String.replace(~r/[^a-z]/, "") |> String.length()
-
-  defp fits?(word, difficulty) do
-    n = letter_count(word)
-
-    case difficulty do
-      :easy -> n in 4..7
-      :normal -> n in 5..11
-      :hard -> n >= 9
-    end
-  end
+  @doc "The question tier each difficulty draws from."
+  def tier(:easy), do: 1
+  def tier(:normal), do: 2
+  def tier(:hard), do: 3
 end

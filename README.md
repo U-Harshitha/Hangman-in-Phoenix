@@ -15,7 +15,7 @@ plus an **X-ray mode** that opens up the page and shows how Phoenix makes it wor
 | 04 | Brooklyn Nine-Nine | Cheddar wanders into a police lineup | Cheddar gets booked |
 | 00 | Channel surf | a different show every episode | |
 
-- 160+ trivia answers, each with a clue that doubles as a fun fact (`priv/words/<show>.txt`, one `answer | clue` per line)
+- 160+ trivia answers in three tiers (Fan, Superfan, Deep cut), each with a clue that doubles as a fun fact (`priv/words/<show>.txt`, one `answer | tier | clue` per line)
 - Styled to sit next to the portfolio: the same light studio, type (Bricolage Grotesque,
   Instrument Sans, JetBrains Mono, Kalam), haldi accent and part colours (one per show)
 - A TV guide with a gliding remote cursor and programme progress, and a retro TV with rabbit ears,

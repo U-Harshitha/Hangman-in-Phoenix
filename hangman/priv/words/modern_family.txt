@@ -1,38 +1,38 @@
-# answer | clue
-dunphy | Phil and Claire's family name
-pritchett | Jay's family name
-phil dunphy | The real estate agent who's sure he's the "cool dad"
-claire dunphy | Jay's daughter, who later runs the family business
-haley dunphy | The eldest Dunphy child
-alex dunphy | The family's genius middle child
-luke dunphy | The youngest Dunphy, famously chaotic
-jay pritchett | The family patriarch, married to Gloria
-gloria | Jay's wife, from Colombia
-manny | Gloria's son, an old soul who writes poetry
-mitchell | Jay's son, a lawyer
-cameron | Mitchell's husband, a music teacher turned football coach
-lily | Mitchell and Cam's daughter, adopted from Vietnam
-fizbo | Cam's clown alter ego
-pritchett's closets | Jay's company
-realtor | Phil's profession
-magic | Phil's beloved hobby, with mixed results
-colombia | Gloria's home country
-broken step | The stair Phil never gets around to fixing
-phil's-osophy | Phil's book of life advice
-stella | Jay's adored French bulldog
-larry | Mitchell and Cam's cat
-dylan | Haley's on-and-off boyfriend, who she eventually marries
-clive bixby | Phil's role-play alter ego
-pepper saltzman | Mitchell and Cam's flamboyant party-planner friend
-joe pritchett | Jay and Gloria's son
-mockumentary | The show's interview-to-camera format
-vietnam | The country Lily was adopted from
-lawyer | Mitchell's profession
-football coach | One of Cam's jobs at the high school
-gil thorpe | Phil's smug rival realtor
-rainer shine | Haley's weatherman boyfriend
-hawaii | Where the family vacations in season one
-andy bailey | Haley's crush, who works as a "manny"
-real estate | Phil's industry
-family reunion | The kind of gathering this show is built around
-roller coaster | Phil's favourite theme park thrill
+# answer | tier | clue
+# tier 1 = Fan, 2 = Superfan, 3 = Deep cut. The clue shows during play and
+# again as trivia afterwards, so it should point at the answer without naming it.
+fizbo | 1 | Cam's clown alter ego, who turns up at Luke's birthday party
+clive bixby | 1 | The smooth alter ego Phil uses on Valentine's Day role-play nights
+pritchett's closets | 1 | Jay's company, later run by Claire
+broken step | 1 | The stair Phil has promised to fix for years
+stella | 1 | Jay's French bulldog, whom he loves more than most people
+phil's-osophy | 1 | A realtor dad's handwritten book of life wisdom
+pepper saltzman | 1 | Mitchell and Cam's flamboyant friend who plans parties to the second
+rainer shine | 1 | The TV weatherman Haley dates, much older than her
+gil thorpe | 1 | Phil's rival realtor, all smiles to his face
+andy bailey | 1 | The manny who falls for Haley
+larry | 1 | Mitchell and Cam's cat, very much Cam's baby
+dylan | 1 | Haley's on-again boyfriend, a musician of limited range
+colombia | 1 | Gloria's home country
+realtor | 1 | Phil's job, which he treats as a calling
+dede | 1 | Jay's first wife, mother of Claire and Mitchell
+javier | 2 | Manny's charming, unreliable father
+frank dunphy | 2 | Phil's warm-hearted father, who later remarries
+in the moonlight | 2 | Dylan's slow jam for Haley, with an unfortunate subtitle
+poppy and george | 2 | Haley and Dylan's twins
+missouri | 2 | Cam's home state, where the farm and the cousins live
+caltech | 2 | The university Alex picks, to the family's surprise
+city council | 2 | The seat Claire runs for and loses
+duane bailey | 2 | The man who beats Claire in her run for local office
+sanjay | 2 | Alex's academic rival, who competes for valedictorian
+fulgencio | 2 | The name Gloria wanted for baby Joe
+pilar | 3 | Gloria's mother, a force of nature
+walt kleezak | 3 | The cranky old neighbour Luke befriends
+arvin fennerman | 3 | The scientist Haley dates, much smarter than she expects
+ronaldo | 3 | Pepper's partner
+barb | 3 | Cam's mother, back on the farm
+lily tucker-pritchett | 3 | Mitchell and Cam's daughter's full name
+football coach | 2 | Cam's surprising side job at the local school
+lorraine | 3 | The woman Phil's father marries in his second act
+grace | 3 | Phil's mother, whose memorial brings his father to stay
+beth | 3 | Andy's girlfriend, the reason he and Haley keep circling each other
