@@ -1,45 +1,48 @@
-# answer | clue (the clue is shown during play and as a fun fact afterwards)
-central perk | The coffee house where the gang spends half their lives
-marcel | Ross's capuchin monkey, who ends up at the San Diego Zoo
-smelly cat | Phoebe's most famous song, which later gets a music video
-pivot | What Ross keeps yelling while moving a couch up the stairs
-unagi | Ross calls it "a state of total awareness" (it's actually freshwater eel)
-lobster | Phoebe's theory: Ross is Rachel's one of these, because they mate for life
-gunther | Central Perk's bleached-blond manager, quietly in love with Rachel
-janice | Chandler's on-and-off girlfriend with an unforgettable laugh
-chandler bing | Works in "statistical analysis and data reconfiguration"
-monica geller | Chef, neat freak, and the most competitive person in the group
-phoebe buffay | Plays guitar at the coffee house and has a twin named Ursula
-joey tribbiani | Aspiring actor who never shares food
-rachel green | Ran away from her wedding and straight into the coffee house
-ross geller | Paleontologist who has been married three times
-paleontologist | Ross's job, which he will happily explain at length
-holiday armadillo | Ross's costume when he can't find a Santa suit
-moo point | Joey says it's like a cow's opinion: it doesn't matter
-regina phalange | Phoebe's go-to fake name
-ken adams | Joey's go-to fake name
-drake ramoray | Joey's neurosurgeon character on a daytime soap
-days of our lives | The soap opera that makes Joey famous
-hugsy | Joey's beloved stuffed penguin
-chick and duck | Joey and Chandler's unusual pets
-foosball | The game table that replaces Joey and Chandler's kitchen table
-ugly naked guy | The neighbour across the street the gang can't stop watching
-mr heckles | The grumpy downstairs neighbour who complains about the noise
-thanksgiving | Holiday behind many classic episodes, including a turkey on Monica's head
-geller cup | The trophy Ross and Monica fight over at touch football
-mike hannigan | The pianist who marries Phoebe in the snow
-las vegas | Where Ross and Rachel get drunkenly married
-london | The city where Ross says the wrong name at his wedding
-trifle | Rachel's Thanksgiving dessert, accidentally made with a layer of beef
-the routine | Monica and Ross's legendary New Year's Eve dance
-apothecary table | The Pottery Barn piece Rachel hides from Phoebe
-moist maker | The extra gravy-soaked slice in Ross's beloved leftover sandwich
-cups | The made-up card game Chandler uses to give Joey money
-purple | The colour of Monica's apartment door
-estelle | Joey's chain-smoking talent agent
-treeger | The building superintendent who makes Rachel cry
-richard burke | Monica's ophthalmologist boyfriend with a moustache
-bloomingdale's | The department store where Rachel gets her first fashion job
-ralph lauren | The fashion company Rachel works for in later seasons
-emily | The British woman Ross marries (briefly)
-pheebs | Joey's nickname for Phoebe
+# answer | tier | clue
+# tier 1 = Fan, 2 = Superfan, 3 = Deep cut. The clue shows during play and
+# again as trivia afterwards, so it should point at the answer without naming it.
+unagi | 1 | Ross calls it a state of total awareness; the sushi menu disagrees
+moo point | 1 | Joey's take on an opinion that doesn't matter, courtesy of a cow
+moist maker | 1 | The gravy-soaked slice in the middle of Ross's stolen sandwich
+holiday armadillo | 1 | Half man, half animal, all Hanukkah: Ross's emergency costume
+the routine | 1 | What Ross and Monica rehearsed for years, then performed on a New Year's TV special
+hugsy | 1 | The bedtime penguin Joey will not share
+geller cup | 1 | A troll doll nailed to a block of wood, fought over every Thanksgiving
+chick and duck | 1 | The two pets that move in with Joey and Chandler
+smelly cat | 1 | Phoebe's hit song, later recorded by a singer with a much better voice
+drake ramoray | 1 | The neurosurgeon who falls down an elevator shaft, then gets a brain transplant
+jellyfish | 1 | Monica's beach injury, treated in a way nobody wants to discuss
+cups | 1 | The card game Chandler invents so he can lose fifteen hundred dollars to Joey
+estelle | 1 | Joey's chain-smoking agent, whose only other client eats paper
+treeger | 1 | The building super who takes ballroom lessons from Joey
+regina phalange | 1 | Phoebe's alias of choice, used again when she phones a London hotel
+tulsa | 2 | The city Chandler gets transferred to after nodding along, half asleep, in a meeting
+yemen | 2 | Where Chandler pretends to move to escape Janice, and actually boards the plane
+transponster | 2 | Rachel's desperate final-round guess at Chandler's job, which loses the apartment
+chanandler bong | 2 | The name printed on the TV Guide that keeps arriving for Chandler
+minsk | 2 | Where Phoebe's scientist boyfriend David is sent on a research grant
+bamboozled | 2 | The game show Joey auditions to host, with a wheel of mayhem
+susan bunch | 2 | The woman Carol marries, much to Ross's discomfort
+bonnie | 2 | Ross's girlfriend whom Rachel talks into shaving her head again
+julie | 2 | The paleontologist Ross meets in China and brings home, to Rachel's horror
+paolo | 2 | Rachel's Italian boyfriend who makes a pass at Phoebe during a massage
+tag jones | 2 | The assistant Rachel hires for his looks rather than his résumé
+eddie | 2 | The roommate who comes home to find his locks changed and a new roommate in place
+mockolate | 2 | The synthetic chocolate Monica is paid to make recipes with
+consuela bananahammock | 2 | The surname Phoebe picks when she changes her name, after Princess
+jack and erica | 2 | The twins Monica and Chandler take home in the finale
+gladys | 3 | Phoebe's hideous mixed-media portrait that Monica and Rachel each try to make the other keep
+helena handbasket | 3 | Charles Bing's stage name in his Las Vegas show
+viva las gaygas | 3 | The burlesque revue Chandler's father headlines
+nestle toulouse | 3 | The mysterious Frenchwoman credited with Phoebe's grandmother's cookie recipe
+weekend at bernie's | 3 | The film Rachel really loves, while claiming her favourite is Dangerous Liaisons
+mary angela | 3 | The sister Chandler fools around with at a party, then has to pick out of a lineup
+maurice | 3 | Joey's childhood imaginary friend, a space cowboy
+monkeyshine beer | 3 | The brand Marcel shot a commercial for before his film career
+leslie | 3 | The only girl among the triplets Phoebe carries for her brother
+helen | 3 | The name Carol and Susan had picked in case the baby was a girl
+gavin mitchell | 3 | The man who covers Rachel's job at Ralph Lauren while she's on maternity leave
+joanna | 3 | Rachel's boss at Bloomingdale's, whose death leaves Rachel's promotion in limbo
+pete becker | 3 | Monica's millionaire boyfriend who takes up ultimate fighting
+mona | 3 | The girlfriend who walks out once she learns Ross shares an apartment with Rachel
+crap bag | 3 | Mike's retaliation when Phoebe picks a ridiculous new name

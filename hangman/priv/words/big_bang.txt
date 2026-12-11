@@ -1,42 +1,44 @@
-# answer | clue
-bazinga | Sheldon's signal that he was only joking
-soft kitty | The song Sheldon needs sung to him when he's sick
-sheldon cooper | Theoretical physicist with an IQ of 187
-leonard hofstadter | Experimental physicist and Sheldon's long-suffering roommate
-penny | The aspiring actress who lives across the hall
-howard wolowitz | Engineer with a master's from MIT who goes to space
-raj koothrappali | Astrophysicist who at first can't talk to women without a drink
-amy farrah fowler | Neurobiologist who eventually marries Sheldon
-bernadette | Microbiologist who marries Howard
-stuart | The owner of the comic book store
-caltech | The university where the guys work
-cheesecake factory | The restaurant where Penny waits tables
-pasadena | The California city where the show is set
-my spot | Sheldon's sacred seat on the couch
-roommate agreement | Sheldon and Leonard's very long legal contract
-schrodinger's cat | The thought experiment Sheldon uses to explain a first date
-string theory | Sheldon's research field for most of the series
-physicist | What Sheldon, Leonard and Raj all are
-froot loops | The nickname Howard gets stuck with on the space station
-astronaut | Howard's title after his trip to the ISS
-fun with flags | Sheldon and Amy's web show
-klingon boggle | A word game from game night, played in a fictional language
-doppler effect | Sheldon's Halloween costume that nobody recognises
-nobel prize | What Sheldon and Amy win in the finale
-super asymmetry | Sheldon and Amy's prize-winning theory
-elevator | Out of order in their building for most of the series
-spock | Sheldon's hero from Star Trek
-star trek | The sci-fi franchise the guys worship
-wil wheaton | Sheldon's long-time nemesis, played by the actor himself
-penny blossoms | Penny's flower hair-clip business
-meemaw | Sheldon's beloved grandmother
-texas | Sheldon's home state
-trains | Sheldon's favourite way to travel, and favourite hobby
-cinnamon | Raj's pampered Yorkshire terrier
-leslie winkle | Leonard's colleague who constantly feuds with Sheldon
-comic book store | Where the guys go every Wednesday
-halo night | A weekly video game night in the early seasons
-rock paper scissors lizard spock | Sheldon's expanded hand game
-mrs wolowitz | Howard's mother, heard but never seen
-knock knock knock penny | Sheldon's three-times-three door ritual
-whiteboard | Where Sheldon works out his equations
+# answer | tier | clue
+# tier 1 = Fan, 2 = Superfan, 3 = Deep cut. The clue shows during play and
+# again as trivia afterwards, so it should point at the answer without naming it.
+soft kitty | 1 | Sung, verse by verse, only when Sheldon is sick
+roommate agreement | 1 | The binding document that covers everything from the thermostat to zombie outbreaks
+fun with flags | 1 | Sheldon's web show about vexillology, co-hosted by Amy
+penny blossoms | 1 | The rhinestone flower hair clips that become a doomed business, with Sheldon as the workforce
+meemaw | 1 | The only person who can get Sheldon to behave
+klingon boggle | 1 | The game night word game played in a language from Star Trek
+leslie winkle | 1 | The physicist who calls Sheldon "dumbass" and treats Leonard as a casual fling
+doppler effect | 1 | The Halloween costume nobody understands, complete with a sound
+stuart bloom | 1 | The gloomy owner of the comic book store
+wil wheaton | 1 | Sheldon's mortal enemy, ever since a no-show at a convention
+cinnamon | 1 | Raj's pampered Yorkshire terrier
+neurobiologist | 1 | Amy's job, which involves addicting monkeys to cigarettes
+halley | 1 | Howard and Bernadette's first child, named after a comet
+cheesecake factory | 1 | Where Penny waits tables and Sheldon orders the same burger every Tuesday
+string theory | 1 | The field Sheldon finally abandons, comparing it to a long, bad relationship
+barry kripke | 2 | The rival with a speech impediment whose robot crushes the guys' entry
+zack | 2 | Penny's sweet, dim ex who joins the guys' Justice League costume group as Superman
+kurt | 2 | Penny's towering ex who makes Leonard back off at a party
+beverly hofstadter | 2 | Leonard's psychiatrist mother, who analyses everyone at dinner
+missy | 2 | Sheldon's twin sister, whom the guys compete to date
+priya | 2 | Raj's sister, a lawyer, who dates Leonard behind Raj's back
+arctic | 2 | Where the guys spend three months, faking results to keep Sheldon happy
+professor proton | 2 | The children's TV scientist Sheldon hires for a thousand-dollar private visit
+stephen hawking | 2 | He finds an arithmetic error in Sheldon's paper; Sheldon faints
+super asymmetry | 2 | The theory that wins Sheldon and Amy a Nobel Prize
+the flash | 2 | The superhero all four guys turn up as at Penny's Halloween party
+leonard nimoy | 2 | Whose DNA is on the napkin Penny gives Sheldon for Christmas
+lucy | 2 | Raj's girlfriend with severe social anxiety, who climbs out of a restaurant window
+dennis kim | 2 | The fifteen-year-old prodigy who makes Sheldon feel obsolete
+ramona nowitzki | 2 | The graduate student who rations Sheldon's leisure time
+magnetic monopole | 3 | What the North Pole expedition is supposed to detect
+the one ring | 3 | The yard-sale prop the guys fight over all night
+siebert | 3 | The university president who keeps sending the guys to woo donors
+gablehauser | 3 | The new department head Sheldon insults on day one, and gets himself fired
+bert | 3 | The Caltech geologist, always alone at lunch, who wins a MacArthur grant
+alex jensen | 3 | The assistant Sheldon hires, who ends up more interested in Leonard
+emily sweeney | 3 | Raj's dermatologist girlfriend with a dark sense of humour
+stephanie | 3 | The doctor who moves into Leonard's room without him noticing
+mrs latham | 3 | The wealthy donor who seduces Leonard
+lalita gupta | 3 | Raj's childhood friend, whom Sheldon insists is an Indian princess from a storybook
+zazzles | 3 | The cat Sheldon names for being, in his words, so zazzy
