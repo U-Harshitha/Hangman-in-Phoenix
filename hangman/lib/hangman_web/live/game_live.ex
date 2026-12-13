@@ -423,7 +423,7 @@ defmodule HangmanWeb.GameLive do
     ~H"""
     <header class="topbar">
       <a href={@portfolio_url} class="mark" aria-label="Back to the portfolio">
-        <span class="mark-glyph" aria-hidden="true">H.U.</span>
+        <span class="mark-glyph" aria-hidden="true">HU</span>
         <span class="mark-sub">
           <svg viewBox="0 0 20 20" class="size-3.5" aria-hidden="true">
             <path
