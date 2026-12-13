@@ -409,9 +409,9 @@ button.tool-brand:hover {
 }
 
 .btn-primary {
-  background: var(--ink);
-  color: var(--bg);
-  border-color: var(--ink);
+  background: #7b2d3b;
+  color: #f6eee4;
+  border-color: #7b2d3b;
 }
 
 .btn-primary::after {
